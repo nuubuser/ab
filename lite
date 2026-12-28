@@ -1,11 +1,11 @@
 127.0.0.1  localhost
 ::1  localhost
 
-0.0.0.0 ml.aihelp.net/elva/api/v5.0/initset
+0.0.0.0 ml.aihelp.net
 0.0.0.0 app.adjust.io
 0.0.0.0 app.adjust.com
 0.0.0.0 apmplus.ap-southeast-1.volces.com
-0.0.0.0 security.dksecsg.com/pilvinen/v1/r
+0.0.0.0 security.dksecsg.com
 0.0.0.0 security.dksecsg.com
 0.0.0.0 gplog-sg.byteoversea.com
 0.0.0.0 tnc16-alisg.isnssdk.com
